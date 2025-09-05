@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Stylestatementz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="products.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Stylestatementz</span>
+                    </a>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Categories</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="index.html#blog" data-category="fashion">Fashion</a></li>
+                                <li><a href="index.html#blog" data-category="beauty">Beauty</a></li>
+                                <li><a href="index.html#blog" data-category="lifestyle">Lifestyle</a></li>
+                                <li><a href="index.html#blog" data-category="technology">Technology</a></li>
+                                <li><a href="index.html#blog" data-category="wellness">Wellness</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html" class="active">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <input type="text" id="productSearchInput" placeholder="Search products...">
+                        <button id="productSearchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <h1 class="hero-title">Curated Product Recommendations</h1>
+            <p class="hero-subtitle">Discover our handpicked selection of the best products in fashion, beauty, tech, and wellness</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <main class="products-main">
+        <div class="container">
+            <!-- Filter Bar -->
+            <div class="products-filter-bar">
+                <div class="filter-group">
+                    <button class="product-filter-btn active" data-filter="all">All Products</button>
+                    <button class="product-filter-btn" data-filter="Beauty">Beauty</button>
+                    <button class="product-filter-btn" data-filter="Technology">Technology</button>
+                    <button class="product-filter-btn" data-filter="Fashion">Fashion</button>
+                    <button class="product-filter-btn" data-filter="Wellness">Wellness</button>
+                </div>
+                <div class="sort-group">
+                    <select id="productSort">
+                        <option value="featured">Featured</option>
+                        <option value="rating">Highest Rated</option>
+                        <option value="reviews">Most Reviews</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be loaded here -->
+            </div>
+        </div>
+    </main>
+
+    <!-- Product Detail Modal -->
+    <div id="productModal" class="product-modal">
+        <div class="product-modal-content">
+            <span class="modal-close">&times;</span>
+            <div class="modal-body">
+                <!-- Product details will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="logo-icon">✦</span> Stylestatementz
+                    </h3>
+                    <p>Your ultimate destination for fashion, beauty, and lifestyle inspiration.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Fashion</a></li>
+                        <li><a href="#">Beauty</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                        <li><a href="#">Wellness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@stylestatementz.com</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 8900</p>
+                    <p><i class="fas fa-map-marker-alt"></i> New York, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stylestatementz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="products.js"></script>
+</body>
+</html>

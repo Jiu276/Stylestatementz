@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article - Stylestatementz</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="article.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Stylestatementz</span>
+                    </a>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Categories</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="index.html#blog" data-category="fashion">Fashion</a></li>
+                                <li><a href="index.html#blog" data-category="beauty">Beauty</a></li>
+                                <li><a href="index.html#blog" data-category="lifestyle">Lifestyle</a></li>
+                                <li><a href="index.html#blog" data-category="technology">Technology</a></li>
+                                <li><a href="index.html#blog" data-category="wellness">Wellness</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search articles...">
+                        <button id="searchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Article Hero -->
+    <section class="article-hero" id="articleHero">
+        <div class="article-hero-overlay"></div>
+        <div class="article-hero-content">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="index.html">Home</a>
+                    <span>/</span>
+                    <a href="index.html#blog" id="breadcrumbCategory">Category</a>
+                    <span>/</span>
+                    <span id="breadcrumbTitle">Article</span>
+                </div>
+                <h1 class="article-title" id="articleTitle">Loading...</h1>
+                <div class="article-meta">
+                    <span class="meta-item"><i class="far fa-calendar"></i> <span id="articleDate">--</span></span>
+                    <span class="meta-item"><i class="far fa-user"></i> <span id="articleAuthor">--</span></span>
+                    <span class="meta-item"><i class="far fa-clock"></i> <span id="articleReadTime">--</span></span>
+                    <span class="meta-item"><i class="far fa-folder"></i> <span id="articleCategory">--</span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <main class="article-main">
+        <div class="container">
+            <div class="article-wrapper">
+                <!-- Main Content -->
+                <article class="article-content">
+                    <div class="article-featured-image">
+                        <img id="articleImage" src="" alt="">
+                    </div>
+
+                    <div class="article-body" id="articleContent">
+                        <!-- Article content will be loaded here -->
+                    </div>
+
+                    <!-- Share Section -->
+                    <div class="article-share">
+                        <h3>Share this article</h3>
+                        <div class="share-buttons">
+                            <a href="#" class="share-btn facebook" onclick="shareOnFacebook()">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="share-btn twitter" onclick="shareOnTwitter()">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#" class="share-btn pinterest" onclick="shareOnPinterest()">
+                                <i class="fab fa-pinterest-p"></i>
+                            </a>
+                            <a href="#" class="share-btn linkedin" onclick="shareOnLinkedIn()">
+                                <i class="fab fa-linkedin-in"></i>
+                            </a>
+                            <a href="#" class="share-btn email" onclick="shareByEmail()">
+                                <i class="fas fa-envelope"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Author Bio -->
+                    <div class="author-bio">
+                        <div class="author-avatar">
+                            <img id="authorAvatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="">
+                        </div>
+                        <div class="author-info">
+                            <h3 id="authorName">Author Name</h3>
+                            <p id="authorBio">Contributing writer at Stylestatementz with expertise in fashion and lifestyle. Passionate about helping readers discover their personal style.</p>
+                            <div class="author-social">
+                                <a href="#"><i class="fab fa-twitter"></i></a>
+                                <a href="#"><i class="fab fa-instagram"></i></a>
+                                <a href="#"><i class="fab fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Related Articles -->
+                    <div class="related-articles">
+                        <h2>Related Articles</h2>
+                        <div class="related-grid" id="relatedArticles">
+                            <!-- Related articles will be loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Comments Section -->
+                    <div class="comments-section">
+                        <h2>Comments</h2>
+                        <div class="comment-form">
+                            <h3>Leave a Comment</h3>
+                            <form id="commentForm">
+                                <div class="form-row">
+                                    <input type="text" placeholder="Name *" required>
+                                    <input type="email" placeholder="Email *" required>
+                                </div>
+                                <textarea placeholder="Your comment *" rows="5" required></textarea>
+                                <button type="submit" class="btn btn-primary">Post Comment</button>
+                            </form>
+                        </div>
+                        
+                        <div class="comments-list" id="commentsList">
+                            <div class="comment">
+                                <div class="comment-avatar">
+                                    <img src="https://images.unsplash.com/photo-1633332755192-727a05c4013d?w=60&h=60&fit=crop" alt="">
+                                </div>
+                                <div class="comment-content">
+                                    <h4>John Doe</h4>
+                                    <span class="comment-date">2 days ago</span>
+                                    <p>Great article! Really helped me understand the latest trends.</p>
+                                </div>
+                            </div>
+                            <div class="comment">
+                                <div class="comment-avatar">
+                                    <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=60&h=60&fit=crop" alt="">
+                                </div>
+                                <div class="comment-content">
+                                    <h4>Jane Smith</h4>
+                                    <span class="comment-date">1 week ago</span>
+                                    <p>Love the tips shared here. Can't wait to try them out!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Sidebar -->
+                <aside class="article-sidebar">
+                    <!-- Search Widget -->
+                    <div class="widget search-widget">
+                        <h3 class="widget-title">Search</h3>
+                        <form class="sidebar-search">
+                            <input type="text" placeholder="Search articles...">
+                            <button type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                    </div>
+
+                    <!-- Categories Widget -->
+                    <div class="widget categories-widget">
+                        <h3 class="widget-title">Categories</h3>
+                        <ul class="category-list">
+                            <li><a href="index.html#blog" data-category="fashion">Fashion <span>(15)</span></a></li>
+                            <li><a href="index.html#blog" data-category="beauty">Beauty <span>(12)</span></a></li>
+                            <li><a href="index.html#blog" data-category="lifestyle">Lifestyle <span>(18)</span></a></li>
+                            <li><a href="index.html#blog" data-category="technology">Technology <span>(8)</span></a></li>
+                            <li><a href="index.html#blog" data-category="wellness">Wellness <span>(10)</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Popular Posts Widget -->
+                    <div class="widget popular-widget">
+                        <h3 class="widget-title">Popular Posts</h3>
+                        <div class="popular-posts" id="popularPosts">
+                            <!-- Popular posts will be loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Tags Widget -->
+                    <div class="widget tags-widget">
+                        <h3 class="widget-title">Popular Tags</h3>
+                        <div class="tag-cloud">
+                            <a href="#" class="tag">Fashion</a>
+                            <a href="#" class="tag">Style</a>
+                            <a href="#" class="tag">Beauty</a>
+                            <a href="#" class="tag">Trends</a>
+                            <a href="#" class="tag">Lifestyle</a>
+                            <a href="#" class="tag">Wellness</a>
+                            <a href="#" class="tag">Tech</a>
+                            <a href="#" class="tag">DIY</a>
+                        </div>
+                    </div>
+
+                    <!-- Newsletter Widget -->
+                    <div class="widget newsletter-widget">
+                        <h3 class="widget-title">Newsletter</h3>
+                        <p>Subscribe to get the latest updates</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="logo-icon">✦</span> Stylestatementz
+                    </h3>
+                    <p>Your ultimate destination for fashion, beauty, and lifestyle inspiration.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Fashion</a></li>
+                        <li><a href="#">Beauty</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                        <li><a href="#">Wellness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@stylestatementz.com</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 8900</p>
+                    <p><i class="fas fa-map-marker-alt"></i> New York, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stylestatementz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="article.js"></script>
+</body>
+</html>

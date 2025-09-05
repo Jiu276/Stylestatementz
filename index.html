@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylestatementz - Fashion & Lifestyle Blog</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="nav-wrapper">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">✦</span>
+                        <span class="logo-text">Stylestatementz</span>
+                    </a>
+                    <button class="mobile-toggle" id="mobileToggle">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                    <ul class="nav-menu" id="navMenu">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle">Categories</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#" data-category="fashion">Fashion</a></li>
+                                <li><a href="#" data-category="beauty">Beauty</a></li>
+                                <li><a href="#" data-category="lifestyle">Lifestyle</a></li>
+                                <li><a href="#" data-category="technology">Technology</a></li>
+                                <li><a href="#" data-category="wellness">Wellness</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="search-bar">
+                        <input type="text" id="searchInput" placeholder="Search articles...">
+                        <button id="searchBtn"><i class="fas fa-search"></i></button>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-slider">
+            <div class="hero-slide active">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1600&h=600&fit=crop" alt="Fashion Hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">Welcome to Stylestatementz</h1>
+                    <p class="hero-subtitle">Discover the latest in fashion, beauty, and lifestyle</p>
+                    <a href="#blog" class="btn btn-primary">Explore Articles</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Featured Section Full Width -->
+        <section class="featured-section-full">
+            <div class="container">
+                <div class="featured-header">
+                    <h2 class="section-title">Featured Articles</h2>
+                    <p class="section-subtitle">Our handpicked selection of must-read content</p>
+                </div>
+                <div class="featured-grid" id="featuredGrid">
+                    <!-- Featured articles will be loaded here -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Browse by Category</h2>
+                <div class="category-cards">
+                    <div class="category-card" data-category="fashion">
+                        <div class="category-icon"><i class="fas fa-tshirt"></i></div>
+                        <h3>Fashion</h3>
+                        <p>Latest trends & style guides</p>
+                    </div>
+                    <div class="category-card" data-category="beauty">
+                        <div class="category-icon"><i class="fas fa-spa"></i></div>
+                        <h3>Beauty</h3>
+                        <p>Skincare & makeup tips</p>
+                    </div>
+                    <div class="category-card" data-category="lifestyle">
+                        <div class="category-icon"><i class="fas fa-home"></i></div>
+                        <h3>Lifestyle</h3>
+                        <p>Living your best life</p>
+                    </div>
+                    <div class="category-card" data-category="technology">
+                        <div class="category-icon"><i class="fas fa-laptop"></i></div>
+                        <h3>Technology</h3>
+                        <p>Gadgets & digital trends</p>
+                    </div>
+                    <div class="category-card" data-category="wellness">
+                        <div class="category-icon"><i class="fas fa-heart"></i></div>
+                        <h3>Wellness</h3>
+                        <p>Health & mindfulness</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section with Better Layout -->
+        <section class="blog-section" id="blog">
+            <div class="container">
+                <div class="blog-wrapper">
+                    <div class="blog-main">
+                        <div class="blog-header">
+                            <h2 class="section-title">Latest Articles</h2>
+                            <div class="filter-buttons">
+                                <button class="filter-btn active" data-filter="all">All</button>
+                                <button class="filter-btn" data-filter="fashion">Fashion</button>
+                                <button class="filter-btn" data-filter="beauty">Beauty</button>
+                                <button class="filter-btn" data-filter="lifestyle">Lifestyle</button>
+                                <button class="filter-btn" data-filter="technology">Technology</button>
+                                <button class="filter-btn" data-filter="wellness">Wellness</button>
+                            </div>
+                        </div>
+                        
+                        <div class="blog-grid" id="blogGrid">
+                            <!-- Blog articles will be loaded here -->
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="pagination" id="pagination">
+                            <!-- Pagination will be loaded here -->
+                        </div>
+                    </div>
+
+                    <!-- Sidebar -->
+                    <aside class="blog-sidebar">
+                        <!-- Social Media Widget -->
+                        <div class="widget social-widget">
+                            <h3 class="widget-title">Follow Us</h3>
+                            <div class="social-links">
+                                <a href="https://facebook.com" target="_blank" class="social-link facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="https://twitter.com" target="_blank" class="social-link twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="https://instagram.com" target="_blank" class="social-link instagram">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="https://pinterest.com" target="_blank" class="social-link pinterest">
+                                    <i class="fab fa-pinterest-p"></i>
+                                </a>
+                                <a href="https://youtube.com" target="_blank" class="social-link youtube">
+                                    <i class="fab fa-youtube"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Popular Posts Widget -->
+                        <div class="widget popular-widget">
+                            <h3 class="widget-title">Popular Posts</h3>
+                            <div class="popular-posts" id="popularPosts">
+                                <!-- Popular posts will be loaded here -->
+                            </div>
+                        </div>
+
+                        <!-- Categories Widget -->
+                        <div class="widget categories-widget">
+                            <h3 class="widget-title">Categories</h3>
+                            <ul class="category-list">
+                                <li><a href="#" data-category="fashion">Fashion <span>(15)</span></a></li>
+                                <li><a href="#" data-category="beauty">Beauty <span>(12)</span></a></li>
+                                <li><a href="#" data-category="lifestyle">Lifestyle <span>(18)</span></a></li>
+                                <li><a href="#" data-category="technology">Technology <span>(8)</span></a></li>
+                                <li><a href="#" data-category="wellness">Wellness <span>(10)</span></a></li>
+                            </ul>
+                        </div>
+
+                        <!-- Newsletter Widget -->
+                        <div class="widget newsletter-widget">
+                            <h3 class="widget-title">Newsletter</h3>
+                            <p>Subscribe to get the latest updates</p>
+                            <form class="newsletter-form">
+                                <input type="email" placeholder="Your email address" required>
+                                <button type="submit" class="btn btn-primary">Subscribe</button>
+                            </form>
+                        </div>
+                    </aside>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">
+                        <span class="logo-icon">✦</span> Stylestatementz
+                    </h3>
+                    <p>Your ultimate destination for fashion, beauty, and lifestyle inspiration.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Categories</h4>
+                    <ul>
+                        <li><a href="#">Fashion</a></li>
+                        <li><a href="#">Beauty</a></li>
+                        <li><a href="#">Lifestyle</a></li>
+                        <li><a href="#">Wellness</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> info@stylestatementz.com</p>
+                    <p><i class="fas fa-phone"></i> +1 234 567 8900</p>
+                    <p><i class="fas fa-map-marker-alt"></i> New York, NY 10001</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Stylestatementz. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
